@@ -1,0 +1,2 @@
+* If you have a **value** that is intended for a very temporary use, preface the variable name with a "_". For example, an argument in a constructor could be "_arguement"
+* If you are instantiating a class and are clearly only using one instance of it, the name should be the lowercase name of the class. e.x. "APIWrapper apiwrapper"
